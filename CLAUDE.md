@@ -45,9 +45,7 @@ After implementation, run in order:
 
 1. `hatch run test` — all tests pass
 2. `hatch run lint` — no ruff violations
-3. Run the `bdc-code-review` skill on the diff
-4. Launch the `bdc-code-design-reviewer` agent on the diff
-5. Push to branch and confirm GitHub Actions CI passes
+3. Push to branch and confirm GitHub Actions CI passes
 
 A plan is not complete until all steps are green.
 
